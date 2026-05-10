@@ -1,18 +1,18 @@
-Hi! 👋 I'm Olga Chernyaeva, a QA Engineer with experience in manual testing of web applications and APIs. I retrained from advertising due to my analytical mindset and interest in IT products.
+Привет! 👋 Я Ольга Черняева, QA-инженер с опытом ручного тестирования веб-приложений и API. Переквалифицировалась из рекламы благодаря аналитическому складу ума и интересу к IT-продуктам.
 
-During web interface verification against requirements, I discovered that identifying and structuring defects brings me the greatest professional interest—this motivated my career change.
+Во время проверки веб-интерфейсов на соответствие ТЗ обнаружила, что выявление и структурирование дефектов вызывает наибольший профессиональный интерес — это мотивировало смену сферы деятельности.
 
-Skills
-Manual Testing: Test cases, bug reports, checklists for web apps and APIs.
+Навыки
+Ручное тестирование: Тест-кейсы, баг-репорты, чек-листы для веб-приложений и API.
 
-Tools & Tech: Postman (backend testing), DevTools (UI debugging), SQL (data validation), Jira (bug tracking).
+Инструменты и технологии: Postman (тестирование бэкенда), DevTools (дебаг интерфейса), SQL (проверка данных), Jira (баг-трекинг).
 
-Web Fundamentals: HTML/CSS/JS, client-server architecture.
+Основы веб: HTML, клиент-серверная архитектура.
 
-Career Goal
-Professional growth in QA with future development into test automation. Open to jobs in Murmansk and remote positions.
+Карьерная цель
+Профессиональный рост в QA с последующим развитием в направлении автоматизации тестирования. Рассматриваю вакансии в Мурманске и удалённую работу.
 
-Contact
+Контакты
 Email: chern.91@yandex.ru
 
 Telegram: t.me/ChernyaevaO
